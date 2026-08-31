@@ -1,0 +1,8 @@
+import type { Deal } from "@/shared/types";
+export const mockDeals: Deal[] = [
+  { id: "d-001", name: "Acme Corp Enterprise License", amount: 120000, currency: "USD", stage: "negotiation", probability: 75, closeDate: "2026-09-30", ownerId: "u1", ownerName: "Alex Chen", accountId: "a1", accountName: "Acme Corp", createdAt: "2026-06-01T10:00:00Z", updatedAt: "2026-08-20T12:00:00Z", tags: ["enterprise"], metadata: {} },
+  { id: "d-002", name: "Globex Expansion", amount: 85000, currency: "USD", stage: "proposal", probability: 50, closeDate: "2026-10-15", ownerId: "u2", ownerName: "Sam Rivera", accountId: "a2", accountName: "Globex", createdAt: "2026-07-10T09:00:00Z", updatedAt: "2026-08-25T11:00:00Z", tags: ["expansion"], metadata: {} },
+  { id: "d-003", name: "Initech Pilot", amount: 25000, currency: "USD", stage: "qualification", probability: 25, closeDate: "2026-11-01", ownerId: "u1", ownerName: "Alex Chen", accountId: "a3", accountName: "Initech", createdAt: "2026-08-01T14:00:00Z", updatedAt: "2026-08-28T10:00:00Z", tags: ["pilot"], metadata: {} },
+  { id: "d-004", name: "Umbrella Renew", amount: 200000, currency: "USD", stage: "closed_won", probability: 100, closeDate: "2026-08-15", ownerId: "u3", ownerName: "Jordan Lee", accountId: "a4", accountName: "Umbrella Inc", createdAt: "2026-05-01T08:00:00Z", updatedAt: "2026-08-15T16:00:00Z", tags: ["renewal"], metadata: {} },
+  { id: "d-005", name: "Stark Industries POC", amount: 45000, currency: "USD", stage: "prospecting", probability: 10, closeDate: "2026-12-01", ownerId: "u2", ownerName: "Sam Rivera", accountId: "a5", accountName: "Stark Industries", createdAt: "2026-08-20T10:00:00Z", updatedAt: "2026-08-25T10:00:00Z", tags: ["poc"], metadata: {} },
+];
